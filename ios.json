@@ -1,12 +1,12 @@
 {
-  "versionName": "4.36",
-  "versionCode": 167,
-  "size": 8287578,
-  "sha256": "09b2ce06c9c5ffeb35e4df3f4f5c40ddbbd86b00b1afed3b326779248a47b094",
+  "versionName": "4.37",
+  "versionCode": 168,
+  "size": 8286819,
+  "sha256": "0a21def33825648f509363e474f0469cd2409c6cad794e52777d23e27aaf693b",
   "pubDate": "2026-12-30",
   "notes": [
-    "左右滑切页改为跟手滑动：拖动时页面实时跟随、相邻页同步移入，松手按位移/速度切页或回弹",
-    "三端版本统一 4.36，仅更新程序，不影响已有记录数据"
+    "检查更新双源分流：大陆走 Gitee、其他地区走 GitHub，失败自动切另一源",
+    "三端版本统一 4.37，仅更新程序，不影响已有记录数据"
   ],
-  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.36.ipa"
+  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.37.ipa"
 }

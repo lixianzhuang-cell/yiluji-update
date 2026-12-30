@@ -1,13 +1,12 @@
 {
-  "versionName": "4.38",
-  "versionCode": 169,
-  "size": 8288761,
-  "sha256": "15e0c3d14a71a87450e1a175abb8783c067a7ebd0e024e9fc9840c905c9617b1",
+  "versionName": "4.39",
+  "versionCode": 170,
+  "size": 8287862,
+  "sha256": "88141119dc54f176698aacd6f804a82ecd9287096ecf8733387655425cbe87ae",
   "pubDate": "2026-12-31",
   "notes": [
-    "修复 iOS 覆盖安装后启动闪退：原生壳内禁用 Service Worker 并注销旧注册，清缓存路径加异常与超时兜底",
-    "安装包改用标准打包方式，启动自动检查更新加防护",
-    "三端版本统一 4.38，仅更新程序，不影响已有记录数据"
+    "修复 iOS 启动闪退：启动路径去掉清缓存，自动检查更新延后",
+    "三端版本统一 4.39，仅更新程序，不影响已有记录数据"
   ],
-  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.38.ipa"
+  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.39.ipa"
 }

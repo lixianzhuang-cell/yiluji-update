@@ -1,12 +1,13 @@
 {
-  "versionName": "4.37",
-  "versionCode": 168,
-  "size": 8286819,
-  "sha256": "0a21def33825648f509363e474f0469cd2409c6cad794e52777d23e27aaf693b",
-  "pubDate": "2026-12-30",
+  "versionName": "4.38",
+  "versionCode": 169,
+  "size": 8288761,
+  "sha256": "15e0c3d14a71a87450e1a175abb8783c067a7ebd0e024e9fc9840c905c9617b1",
+  "pubDate": "2026-12-31",
   "notes": [
-    "检查更新双源分流：大陆走 Gitee、其他地区走 GitHub，失败自动切另一源",
-    "三端版本统一 4.37，仅更新程序，不影响已有记录数据"
+    "修复 iOS 覆盖安装后启动闪退：原生壳内禁用 Service Worker 并注销旧注册，清缓存路径加异常与超时兜底",
+    "安装包改用标准打包方式，启动自动检查更新加防护",
+    "三端版本统一 4.38，仅更新程序，不影响已有记录数据"
   ],
-  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.37.ipa"
+  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.38.ipa"
 }

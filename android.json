@@ -1,0 +1,13 @@
+{
+  "versionName": "4.35",
+  "versionCode": 97,
+  "size": 8268063,
+  "sha256": "5503e66c65e3824d00cefac77af99d31652983cbef8bbb5d615650f3b96602f3",
+  "pubDate": "2026-12-30",
+  "notes": [
+    "更新源切换 GitHub：检查更新只走 GitHub 公开更新仓",
+    "取消 Gitee 更新仓与 IP 分流",
+    "三端版本统一 4.35，仅更新程序，不影响已有记录数据"
+  ],
+  "apkUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.35.apk"
+}

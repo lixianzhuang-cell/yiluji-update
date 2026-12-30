@@ -1,0 +1,13 @@
+{
+  "versionName": "4.35",
+  "versionCode": 166,
+  "size": 8285521,
+  "sha256": "4dd930c9120edef8958538ae385c5d11ab52129ba882566b8073796ec8987d89",
+  "pubDate": "2026-12-30",
+  "notes": [
+    "更新源切换 GitHub：检查更新只走 GitHub 公开更新仓",
+    "取消 Gitee 更新仓与 IP 分流",
+    "三端版本统一 4.35，仅更新程序，不影响已有记录数据"
+  ],
+  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.35.ipa"
+}

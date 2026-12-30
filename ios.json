@@ -1,12 +1,12 @@
 {
-  "versionName": "4.39",
-  "versionCode": 170,
-  "size": 8287862,
-  "sha256": "88141119dc54f176698aacd6f804a82ecd9287096ecf8733387655425cbe87ae",
+  "versionName": "4.40",
+  "versionCode": 171,
+  "size": 8288240,
+  "sha256": "a196964fd10ca8faac88de5203b4d92f84fcf4893ee6cb298a5bdd9f1ecd58ab",
   "pubDate": "2026-12-31",
   "notes": [
-    "修复 iOS 启动闪退：启动路径去掉清缓存，自动检查更新延后",
-    "三端版本统一 4.39，仅更新程序，不影响已有记录数据"
+    "修复 iOS 启动闪退：补齐健康数据用途说明、本地服务防中断、启动不再请求外部地址",
+    "三端版本统一 4.40，仅更新程序，不影响已有记录数据"
   ],
-  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.39.ipa"
+  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.40.ipa"
 }

@@ -1,13 +1,12 @@
 {
-  "versionName": "4.35",
-  "versionCode": 97,
-  "size": 8268063,
-  "sha256": "5503e66c65e3824d00cefac77af99d31652983cbef8bbb5d615650f3b96602f3",
+  "versionName": "4.36",
+  "versionCode": 98,
+  "size": 8272159,
+  "sha256": "741b30e44a68a1c9d3bf541644d10918e8cd6840403baea48a68f136e0931090",
   "pubDate": "2026-12-30",
   "notes": [
-    "更新源切换 GitHub：检查更新只走 GitHub 公开更新仓",
-    "取消 Gitee 更新仓与 IP 分流",
-    "三端版本统一 4.35，仅更新程序，不影响已有记录数据"
+    "左右滑切页改为跟手滑动：拖动时页面实时跟随、相邻页同步移入，松手按位移/速度切页或回弹",
+    "三端版本统一 4.36，仅更新程序，不影响已有记录数据"
   ],
-  "apkUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.35.apk"
+  "apkUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.36.apk"
 }

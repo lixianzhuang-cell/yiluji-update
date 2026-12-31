@@ -1,12 +1,12 @@
 {
-  "versionName": "4.43",
-  "versionCode": 174,
-  "size": 8288411,
-  "sha256": "aeb0f326e054837cf84d12743fd811005fb1b0c757d5376ecf562b7359bb3bb0",
+  "versionName": "4.44",
+  "versionCode": 175,
+  "size": 8288803,
+  "sha256": "6d76b0bd4b9c135e138b7a6caa6a8632309e6fb1bc3b731c5a4fef87b4bfb960",
   "pubDate": "2026-12-31",
   "notes": [
-    "修复左右滑切换趋势页图表闪烁，同步后重排服药提醒，快速记录按钮橙色实心胶囊",
-    "三端版本统一 4.43，仅更新程序，不影响已有记录数据"
+    "修复今日页左右滑时快速记录按钮跳动位置",
+    "三端版本统一 4.44，仅更新程序，不影响已有记录数据"
   ],
-  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.43.ipa"
+  "ipaUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.44.ipa"
 }

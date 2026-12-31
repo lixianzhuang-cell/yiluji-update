@@ -1,12 +1,12 @@
 {
-  "versionName": "4.40",
-  "versionCode": 102,
+  "versionName": "4.43",
+  "versionCode": 105,
   "size": 8272159,
-  "sha256": "85ad8251b189824abdca98daf42274df37614af7eeef22345da5cfae1cae87a2",
+  "sha256": "cbb06b3551eedbe8dd5f8c28eea42a7d20dcfaa47acb48e3390cdd989411efdd",
   "pubDate": "2026-12-31",
   "notes": [
-    "修复 iOS 启动闪退：补齐健康数据用途说明、本地服务防中断、启动不再请求外部地址",
-    "三端版本统一 4.40，仅更新程序，不影响已有记录数据"
+    "修复左右滑切换趋势页图表闪烁，同步后重排服药提醒，快速记录按钮橙色实心胶囊",
+    "三端版本统一 4.43，仅更新程序，不影响已有记录数据"
   ],
-  "apkUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.40.apk"
+  "apkUrl": "https://raw.githubusercontent.com/lixianzhuang-cell/yiluji-update/main/yiluji-v4.43.apk"
 }
